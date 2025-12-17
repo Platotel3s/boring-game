@@ -21,8 +21,6 @@ clean:
 
 run: $(TARGET)
 	./$(TARGET)
-
-# Compile cepat
 quick:
 	g++ -std=c++11 -Wall -O2 -I/usr/include \
 		src/main.cpp src/player.cpp src/weapon.cpp src/enemy.cpp src/world.cpp \
